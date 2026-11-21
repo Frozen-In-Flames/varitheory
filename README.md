@@ -39,3 +39,18 @@ VariTheory began as Theory Engine Studio, a React/TypeScript Space (v0 to v14) w
 Apache License 2.0. See [LICENSE](LICENSE).
 
 Copyright 2026 Aries Hilton / Frozen In Flames.
+
+## The SMF export is a first-class handoff
+
+The MIDI export is not a by-product of the page. The compiler lives in
+`midi.js` as a testable module (the page loads it; Node tests require it),
+and its output follows the fif-smf-1 contract shared across the Frozen In
+Flames music stack: SMF format 1, PPQ 480, a conductor track named "Tempo"
+carrying tempo and time signature at tick 0, one named track per stem, and
+drums on channel 9. Downstream, the same file loads in Frozen In Flames
+Studio, collaborative-midi, and Kindling, and Reactor is the default
+visualizer for it.
+
+Run the contract and regression tests with `node --test tests/`. The suite
+includes a golden test: the extracted module reproduces, byte for byte,
+the output of the original inline implementation it replaced.

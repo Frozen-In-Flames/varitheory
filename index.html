@@ -24,6 +24,7 @@ textarea{width:100%;min-height:90px}table{border-collapse:collapse;width:100%;fo
 <div class="row"><span>Lv <b id="lv" style="color:var(--g)">1</b></span><span>XP <b id="xp" style="color:var(--a)">0</b></span><span>Streak <b id="st" style="color:var(--c)">0</b></span>
 <button id="ping">&#128266;</button><button id="sv">Save project</button><label class="btn">Load project<input type="file" id="imp" accept=".json" hidden></label></div></header>
 <div id="toast"></div><nav id="nav"></nav><main id="main"></main></div>
+<script src="midi.js"></script>
 <script>
 "use strict";
 const NNS_MAJOR_SYSTEM=[
@@ -1641,14 +1642,7 @@ function compile(mode){const bpb=bpbOf(),T={lead:[],chords:[],bass:[],drums:[]},
 const ensure=()=>S.score||(S.score=compile(S.mode));
 const snap=()=>{S.hist.push(JSON.stringify(S.score));if(S.hist.length>60)S.hist.shift();S.redo=[]};
 /* ---------- exporters ---------- */
-const u32=n=>[n>>>24,n>>16&255,n>>8&255,n&255],vlq=n=>{const b=[n&127];while(n>>=7)b.unshift(n&127|128);return b},txt=(ty,s)=>[255,ty,s.length,...[...s].map(c=>c.charCodeAt(0)&127)];
-function trk(ev){ev.sort((a,b)=>a[0]-b[0]||a[2]-b[2]);let last=0;const o=[];ev.forEach(e=>{o.push(...vlq(e[0]-last),...e[1]);last=e[0]});o.push(0,255,47,0);return[77,84,114,107,...u32(o.length),...o]}
-function toMidi(sc){const P=480,us=Math.round(6e7/sc.bpm),dd=sc.meter==7?3:2,
- parts=[77,84,104,100,0,0,0,6,0,1,0,5,P>>8,P&255,...trk([[0,txt(3,"Tempo"),0],[0,[255,81,3,us>>16&255,us>>8&255,us&255],0],[0,[255,88,4,sc.meter,dd,24,8],0]])];
- [["bass",2,38],["chords",1,4],["lead",0,80],["drums",9,-1]].forEach(([k,ch,pg])=>{const ev=[[0,txt(3,k),0]];if(pg>=0)ev.push([0,[192|ch,pg],0]);
-  sc.tracks[k].forEach(n=>{const m=Math.max(0,Math.min(127,n.m)),vel=Math.max(1,Math.min(127,Math.round((n.v||.7)*127)));
-   ev.push([Math.round(n.t*P),[144|ch,m,vel],1],[Math.round((n.t+n.d)*P),[128|ch,m,0],0])});parts.push(...trk(ev))});
- return new Blob([new Uint8Array(parts)],{type:"audio/midi"})}
+const {u32,vlq,txt,trk,midiBytes}=VariTheoryMidi;function toMidi(sc){return new Blob([new Uint8Array(midiBytes(sc))],{type:"audio/midi"})}
 async function toWav(sc,fx){const sr=44100,spb=60/(sc.bpm*(fx.bm||1)),c=new OfflineAudioContext(2,Math.ceil(sr*(sc.len*spb+3)),sr);schedule(c,sc,fx,.05);
  const buf=await c.startRendering(),L=buf.getChannelData(0),R=buf.getChannelData(1),n=L.length,v=new DataView(new ArrayBuffer(44+n*4)),w=(o,s)=>[...s].forEach((ch,i)=>v.setUint8(o+i,ch.charCodeAt(0)));
  w(0,"RIFF");v.setUint32(4,36+n*4,true);w(8,"WAVEfmt ");v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,2,true);v.setUint32(24,sr,true);
