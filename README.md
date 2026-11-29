@@ -30,6 +30,10 @@ The primary compile path is 100% deterministic: the score is the exact mathemati
 
 V16 is the build that was exercised end to end in the Claude.ai demo environment across keys, scales, meters and modes, and re-verified mechanically after the version bump: data parity against the v14 source data, deterministic MIDI output (byte-identical across repeated compiles), mutation invariants over repeated runs, form-template note counts, drum-stem counts, and MIDI file structure (format 1, 480 PPQ).
 
+## Reference fixtures
+
+The `fixtures/` directory holds 15 MIDI files exported by this engine at recorded settings (7 roots, all six scale systems, four meters, three tempos), a ground-truth index of each file's root, scale, tempo, meter and pitch-class set, and a zero-dependency Node verifier that re-derives those values from the MIDI bytes and compares them against the index, with a negative-control test proving the verifier catches corrupted ground truth. Other tools can validate their own key, scale, tempo and meter handling against these files. See [fixtures/FIXTURES.md](fixtures/FIXTURES.md).
+
 ## Lineage
 
 VariTheory began as Theory Engine Studio, a React/TypeScript Space (v0 to v14) with a score-conditioned AI cover engine. V15 ported the exact v14 theory data into a zero-dependency single-file app and replaced the third-party AI cover with offline style presets. V16 is the publication release: the same verified engine, shipped as a public repository with GitHub Pages. V17 adds the cadence-driven drum stem (grid seed x meter pocket x cadence shift), deterministic in every mode and unaffected by lead mutation. The full history is in the app's Library & Log tab.

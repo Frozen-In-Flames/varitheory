@@ -1,0 +1,467 @@
+{
+  "pack": "VariTheory reference MIDI fixtures",
+  "purpose": "Fixed ground truth for cross-tool validation: each file in this directory was produced by the shipped VariTheory engine at the settings recorded here, so other tools can check their own key, scale, tempo and meter handling against files whose correct answers are known.",
+  "generatedBy": "fixtures/generate-fixtures.js, driving the unmodified engine in ../index.html and ../midi.js",
+  "engine": {
+    "app": "VariTheory V17",
+    "mode": "classic",
+    "bars": 16,
+    "drumStem": true,
+    "midiFormat": 1,
+    "ppq": 480,
+    "drumChannel": 10,
+    "note": "Meter value 7 is 7/8; values 3, 4 and 5 are 3/4, 4/4 and 5/4. Pitch-class sets are the melodic tracks only (lead, chords, bass); the drum channel carries no pitch classes."
+  },
+  "fixtures": [
+    {
+      "file": "c-major-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "c-natural-minor-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Aeolian (Natural Minor)",
+      "scaleKey": "natural_minor",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "D#",
+        "F",
+        "G",
+        "G#",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "file": "c-harmonic-minor-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Harmonic Minor (Leading #7)",
+      "scaleKey": "harmonic_minor",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "D#",
+        "F",
+        "G",
+        "G#",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        8,
+        11
+      ]
+    },
+    {
+      "file": "c-melodic-minor-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Melodic Minor (Ascending)",
+      "scaleKey": "melodic_minor",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "D#",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "c-dorian-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Dorian Mode",
+      "scaleKey": "dorian",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "D#",
+        "F",
+        "G",
+        "A",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "c-phrygian-dominant-4-4-120bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Phrygian Dominant",
+      "scaleKey": "phrygian_dominant",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "C#",
+        "E",
+        "F",
+        "G",
+        "G#",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        0,
+        1,
+        4,
+        5,
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "file": "d-major-4-4-120bpm.mid",
+      "root": "D",
+      "rootSemitone": 2,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C#",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        1,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "fsharp-major-4-4-120bpm.mid",
+      "root": "F#",
+      "rootSemitone": 6,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C#",
+        "D#",
+        "F",
+        "F#",
+        "G#",
+        "A#",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        1,
+        3,
+        5,
+        6,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "file": "g-major-4-4-120bpm.mid",
+      "root": "G",
+      "rootSemitone": 7,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F#",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        6,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "asharp-major-4-4-120bpm.mid",
+      "root": "A#",
+      "rootSemitone": 10,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 120,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "D#",
+        "F",
+        "G",
+        "A",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "e-phrygian-dominant-3-4-120bpm.mid",
+      "root": "E",
+      "rootSemitone": 4,
+      "scale": "Phrygian Dominant",
+      "scaleKey": "phrygian_dominant",
+      "tempoBpm": 120,
+      "meter": "3/4",
+      "meterNumerator": 3,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G#",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        5,
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "g-dorian-5-4-120bpm.mid",
+      "root": "G",
+      "rootSemitone": 7,
+      "scale": "Dorian Mode",
+      "scaleKey": "dorian",
+      "tempoBpm": 120,
+      "meter": "5/4",
+      "meterNumerator": 5,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "d-harmonic-minor-7-8-120bpm.mid",
+      "root": "D",
+      "rootSemitone": 2,
+      "scale": "Harmonic Minor (Leading #7)",
+      "scaleKey": "harmonic_minor",
+      "tempoBpm": 120,
+      "meter": "7/8",
+      "meterNumerator": 7,
+      "meterDenominator": 8,
+      "bars": 16,
+      "pitchClasses": [
+        "C#",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "A#"
+      ],
+      "pitchClassNumbers": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "file": "c-major-4-4-90bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 90,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        11
+      ]
+    },
+    {
+      "file": "c-major-4-4-160bpm.mid",
+      "root": "C",
+      "rootSemitone": 0,
+      "scale": "Ionian (Major)",
+      "scaleKey": "major",
+      "tempoBpm": 160,
+      "meter": "4/4",
+      "meterNumerator": 4,
+      "meterDenominator": 4,
+      "bars": 16,
+      "pitchClasses": [
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "A",
+        "B"
+      ],
+      "pitchClassNumbers": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        11
+      ]
+    }
+  ]
+}
