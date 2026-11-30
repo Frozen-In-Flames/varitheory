@@ -122,7 +122,7 @@ const t0 = Date.now();
       purpose: "Fixed ground truth for cross-tool validation: each file in this directory was produced by the shipped VariTheory engine at the settings recorded here, so other tools can check their own key, scale, tempo and meter handling against files whose correct answers are known.",
       generatedBy: "fixtures/generate-fixtures.js, driving the unmodified engine in ../index.html and ../midi.js",
       engine: {
-        app: "VariTheory V17", mode: "classic", bars: 16, drumStem: true,
+        app: "VariTheory V18", mode: "classic", bars: 16, drumStem: true,
         midiFormat: 1, ppq: 480, drumChannel: 10,
         note: "Meter value 7 is 7/8; values 3, 4 and 5 are 3/4, 4/4 and 5/4. Pitch-class sets are the melodic tracks only (lead, chords, bass); the drum channel carries no pitch classes."
       },

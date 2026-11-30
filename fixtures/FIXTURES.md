@@ -9,7 +9,7 @@ its own math against itself.
 ## What is in the pack
 
 - 15 `.mid` files, each exported by the shipped VariTheory engine
-  (`../index.html` with its `../midi.js` SMF module, V17) at recorded
+  (`../index.html` with its `../midi.js` SMF module, V18) at recorded
   settings: classic compile, 16 bars, drum stem enabled. The matrix covers 7 roots (C, D, E, F#, G, A#),
   all six scale systems, four meters (4/4, 3/4, 5/4, 7/8) and three
   tempos (90, 120, 160 BPM).
